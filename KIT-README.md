@@ -1,4 +1,4 @@
-# Task 1: Quarterly User Access Review
+# Task 2: Quarterly User Access Review
 
 > **For your certificate you only need the steps in START-HERE.md.** This file describes the full version. It is optional.
 
